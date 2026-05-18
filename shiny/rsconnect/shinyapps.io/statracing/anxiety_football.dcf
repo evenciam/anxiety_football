@@ -1,0 +1,12 @@
+name: anxiety_football
+title:
+username: statracing
+account: statracing
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17375238
+bundleId: 12008569
+url: https://statracing.shinyapps.io/anxiety_football/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
